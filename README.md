@@ -2,7 +2,7 @@
 
 ###
 
-<p style="font-size: 17px">I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀<br>Actually I am studying but I already work on some fun and useful projects ! 📌</p>
+<p style="font-size: 17px">I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀<br>Actually I am studying at <strong>CODA - École informatique</strong> and I already work on some fun and useful projects ! 📌</p>
 
 ###
 
@@ -10,10 +10,10 @@
 
 ###
 
-<ul style="list-style-type: '- ' ">
-<li>Coding since 2022</li>
+<ul style="list-style-type: '- '; font-size: 17px">
 <li>Actively coding since 2025</li>
 <li>Currently learning React</li>
+<li>Passionate climber</li>
 <li>Enjoying music</li>
 </ul>
 
@@ -23,25 +23,7 @@
 
 ###
 
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="typescript logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="50" alt="tailwindcss logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="java logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="mysql logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="nodejs logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" height="50" alt="discordjs logo"  />
-</div>
+![](https://i.icoziv.workers.dev/icons?i=js,ts,react,tailwind,python,discordjs,mysql,expressjs)
 
 ###
 
@@ -49,7 +31,7 @@
 
 ###
 
-<ul style="font-size: 20px; list-style-type: '- '">
+<ul style="font-size: 17px; list-style-type: '- '">
 <li>
 <a href="https://github.com/rapphcd/PokeClicker">PokéClicker</a> - A small clicker game built in React with PokeAPI and 8bitcn. 🕹️
 </li>
