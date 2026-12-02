@@ -2,7 +2,7 @@
 
 ###
 
-<p style="font-size: 17px">I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀<br>Actually I am studying at <strong>CODA - École informatique</strong> and I already work on some fun and useful projects ! 📌</p>
+<p style="font-size: 17px">I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀<br>Currently, I am studying at <strong>CODA - École informatique</strong> and I already work on some fun and useful projects ! 📌</p>
 
 ###
 
@@ -11,7 +11,7 @@
 ###
 
 <ul style="list-style-type: '- '; font-size: 17px">
-<li>Actively coding since 2025</li>
+<li>Actively coding since end 2025</li>
 <li>Currently learning React</li>
 <li>Passionate climber</li>
 <li>Enjoying music</li>
@@ -23,7 +23,7 @@
 
 ###
 
-![](https://i.icoziv.workers.dev/icons?i=js,ts,react,tailwind,python,discordjs,mysql,expressjs)
+![](https://i.icoziv.workers.dev/icons?i=js,ts,react,tailwind,python,discordjs,mysql,expressjs,obsidian)
 
 ###
 
@@ -33,16 +33,16 @@
 
 <ul style="font-size: 17px; list-style-type: '- '">
 <li>
-<a href="https://github.com/rapphcd/PokeClicker">PokéClicker</a> - A small clicker game built in React with PokeAPI and 8bitcn. 🕹️
+<a href="https://github.com/rapphcd/daily-tracker">DailyTracker</a> - Habit tracking and daily statistics directly in Obsidian. Track your mood, energy, habits, and your custom trackers. 📊
 </li>
 <li>
-<a href="https://github.com/rapphcd/daily-tracker">DailyTracker</a> - Habit tracking and daily statistics directly in Obsidian. 📊
+<a href="https://hugebot.live">Huge</a> - A complete Discord bot designed to help you manage your server. Moderation, security, levels, economy, community: all in one bot. ⚡️
 </li>
 <li>
-<a href="https://github.com/rapphcd/Favourites-HomePage">Favourites Homepage</a> - You perfect browser homepage with meteo, date and all your favourites. ⭐️
+<a href="https://github.com/rapphcd/PokeClicker">PokéClicker</a> - A small pokemon clicker game built in React with PokeAPI and 8bitcn. Collect pokemons, achievements and beat the league.🕹️
 </li>
 <li>
-<a href="https://github.com/rapphcd/obsidian-vault-cleaner">Vault Cleaner</a> - A light Obsidian plugin to clean your vault. 🧹
+<a href="https://github.com/rapphcd/Favourites-HomePage">Favourites Homepage</a> - Your perfect browser homepage with weather, date and all your favourites. ⭐️
 </li>
 </ul>
 
