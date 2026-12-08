@@ -42,7 +42,7 @@
 <a href="https://github.com/rapphcd/PokeClicker">PokéClicker</a> - A small pokemon clicker game built in React with PokeAPI and 8bitcn. Collect pokemons, achievements and beat the league.🕹️
 </li>
 <li>
-<a href="https://github.com/rapphcd/Favourites-HomePage">Favourites Homepage</a> - Your perfect browser homepage with weather, date and all your favourites. ⭐️
+<a href="https://github.com/rapphcd/nas-vuew">NAS-view</a> - See how your NAS is doing from a single dashboard with stats, docker containers and pm2 processes. 👁️
 </li>
 </ul>
 
