@@ -1,6 +1,16 @@
-<h1 align="center" style="font-size:50px">Raphaël</h1>
 
-<div align="center">
+
+<div align="center" width="100%">
+
+<table width="100%">
+
+<tr>
+
+<td width="64%" valign="middle">
+
+<h1>Raphaël</h1>
+
+<div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-rapphcd-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rapphcd)
 &nbsp;
@@ -10,11 +20,28 @@
 
 <h2>👋 Hey !</h2>
 
-###
+<p style="font-size: 17px">
+I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀
+</p>
 
-<p style="font-size: 17px">I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀<br>Currently, I am studying at <strong>CODA - École informatique</strong> and I already work on some fun and useful projects ! 📌</p>
+<p><sub>Based in France · Learning at CODA - École d’informatique</sub></p>
 
-###
+<p>
+<a href="https://github.com/rapphcd">GitHub</a> &nbsp;·&nbsp; <a href="https://raphaelparmentier.fr">Website</a>
+</p>
+
+</td>
+
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/77208630?u=898d9963190b3e3b7160f02935283038233cb126&amp;v=4" width="180" alt="Raphaël avatar" />
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
 
 <h2>About me 📌</h2>
 
