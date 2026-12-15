@@ -1,4 +1,14 @@
-<h1>👋 Hey !</h1>
+<h1 align="center" style="font-size:50px">Raphaël</h1>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-rapphcd-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rapphcd)
+&nbsp;
+[![LeetCode](https://img.shields.io/badge/LeetCode-rw2a-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rw2a/)
+
+</div>
+
+<h2>👋 Hey !</h2>
 
 ###
 
@@ -33,7 +43,7 @@
 
 <ul style="font-size: 17px; list-style-type: '- '">
 <li>
-<a href="https://github.com/rapphcd/daily-tracker">DailyTracker</a> - Habit tracking and daily statistics directly in Obsidian. Track your mood, energy, habits, and your custom trackers. 📊
+<a href="https://github.com/rapphcd/daily-tracker">DailyTracker</a> - Habit tracking and daily statistics directly in Obsidian. Track your mood, energy, habits, and your custom trackers. Gain streaks and get statistics about your days ! 📊
 </li>
 <li>
 <a href="https://hugebot.live">Huge</a> - A complete Discord bot designed to help you manage your server. Moderation, security, levels, economy, community: all in one bot. ⚡️
@@ -56,8 +66,9 @@
 
 ###
 
-<div align="left">
-<img src="https://streak-stats.demolab.com?user=rapphcd&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+<div align="left" style="display: flex;gap: 1rem;">
+<img src="https://streak-stats.demolab.com?user=rapphcd&theme=dark&hide_border=true" alt="rapphcd's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapphcd&theme=dark&show_icons=true&hide_border=true&layout=compact" alt="rapphcd's GitHub Stats" />
 </div>
 
 ###
