@@ -8,7 +8,7 @@
 
 <td width="64%" valign="middle">
 
-<h1>Raphaël</h1>
+<h1>Raphaël </h1>
 
 <div>
 
@@ -24,16 +24,22 @@
 I'm Raph, a French student/beginner developer. I'm interested in new technologies and development. 🚀
 </p>
 
-<p><sub>Based in France · Learning at CODA - École d’informatique</sub></p>
-
 <p>
-<a href="https://github.com/rapphcd">GitHub</a> &nbsp;·&nbsp; <a href="https://raphaelparmentier.fr">Website</a>
+<sub>Active since end 2025</sub>&nbsp;
+<sub>✶&nbsp;Passionate climber</sub>&nbsp;
+<sub>✶&nbsp;Enjoying music</sub>
 </p>
+
+<p><sub>Based in France&nbsp;&nbsp;✶&nbsp;&nbsp;Learning at <strong>CODA - École d’informatique</strong></sub></p>
+
 
 </td>
 
 <td width="36%" valign="middle" align="center">
+
 <img src="https://avatars.githubusercontent.com/u/77208630?u=898d9963190b3e3b7160f02935283038233cb126&amp;v=4" width="180" alt="Raphaël avatar" />
+
+<a href="https://raphaelparmentier.fr">Portfolio</a>
 </td>
 
 </tr>
@@ -42,54 +48,80 @@ I'm Raph, a French student/beginner developer. I'm interested in new technologie
 
 </div>
 
+###
 
-<h2>About me 📌</h2>
+<h2 align="center">My Skills 🔧️</h2>
 
 ###
 
-<ul style="list-style-type: '- '; font-size: 17px">
-<li>Actively coding since end 2025</li>
-<li>Currently learning React</li>
-<li>Passionate climber</li>
-<li>Enjoying music</li>
-</ul>
-
-###
-
-<h2>My Skills 🔧️</h2>
-
-###
+<div align="center">
 
 ![](https://i.icoziv.workers.dev/icons?i=js,ts,react,tailwind,python,discordjs,mysql,expressjs,obsidian)
 
-###
-
-<h2>My Projects 📦</h2>
+</div>
 
 ###
 
-<ul style="font-size: 17px; list-style-type: '- '">
-<li>
-<a href="https://github.com/rapphcd/daily-tracker">DailyTracker</a> - Habit tracking and daily statistics directly in Obsidian. Track your mood, energy, habits, and your custom trackers. Gain streaks and get statistics about your days ! 📊
-</li>
-<li>
-<a href="https://hugebot.live">Huge</a> - A complete Discord bot designed to help you manage your server. Moderation, security, levels, economy, community: all in one bot. ⚡️
-</li>
-<li>
-<a href="https://github.com/rapphcd/PokeClicker">PokéClicker</a> - A small pokemon clicker game built in React with PokeAPI and 8bitcn. Collect pokemons, achievements and beat the league.🕹️
-</li>
-<li>
-<a href="https://github.com/rapphcd/nas-vuew">NAS-view</a> - See how your NAS is doing from a single dashboard with stats, docker containers and pm2 processes. 👁️
-</li>
-</ul>
+
+<div align="center" width="100%">
+<h2 align="center">My Projects 📦</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="middle" align="center">
+
+<div>
+<a href="https://github.com/rapphcd/daily-tracker">DailyTracker</a>
+<p>
+Habit tracking and daily statistics directly in Obsidian. Track your mood, energy, habits, and your custom trackers. Gain streaks and get statistics about your days ! 📊
+</p>
+</div>
+
+</td>
+<td width="50%" valign="middle" align="center">
+
+<div>
+<a href="https://hugebot.live">Huge</a>
+<p>
+A complete Discord bot designed to help you manage your server. Moderation, security, levels, economy, community: all in one bot. ⚡️
+</p>
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle" align="center">
+
+<div>
+<a href="https://github.com/rapphcd/PokeClicker">PokéClicker</a>
+<p>
+A small pokemon clicker game built in React with PokeAPI and 8bitcn. Collect pokemons, achievements and beat the league.🕹️
+</p>
+</div>
+
+</td>
+<td width="50%" valign="middle" align="center">
+
+<div>
+<a href="https://github.com/rapphcd/nas-vuew">NAS-view</a>
+<p>
+See how your NAS is doing from a single dashboard with stats, docker containers and pm2 processes. 👁️
+</p>
+</div>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<p style="font-size: 10px">My public projects aren't fully representative of my skills.</p>
 
 ###
 
-<p style="font-size: 10px">My public projects aren't representative of my skills.</p>
-
-###
-
-<h2>Github Stats 📊</h2>
+<h2 align="center">Github Stats 📊</h2>
 
 ###
 
@@ -100,8 +132,11 @@ I'm Raph, a French student/beginner developer. I'm interested in new technologie
 
 ###
 
-<h2>Support ❤️</h2>
+<h2 align="center">Support ❤️</h2>
 
+<div align="center">
 <a href="https://www.buymeacoffee.com/rapphcd">
 <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160" alt="buymeacoffee" />
 </a>
+</div>
+
