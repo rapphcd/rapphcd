@@ -2,11 +2,11 @@
 
 <div align="center" width="100%">
 
-<table width="100%"  style="border-radius: 18px">
+<table width="100%">
 
 <tr>
 
-<td width="64%" valign="middle">
+<td width="64%">
 
 <h1>Raphaël </h1>
 
