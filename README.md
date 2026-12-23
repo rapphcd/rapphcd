@@ -2,7 +2,7 @@
 
 <div align="center" width="100%">
 
-<table width="100%">
+<table width="100%"  style="border-radius: 18px">
 
 <tr>
 
@@ -37,7 +37,7 @@ I'm Raph, a French student/beginner developer. I'm interested in new technologie
 
 <td width="36%" valign="middle" align="center">
 
-<img src="https://avatars.githubusercontent.com/u/77208630?u=898d9963190b3e3b7160f02935283038233cb126&amp;v=4" width="180" alt="Raphaël avatar" />
+<img src="https://avatars.githubusercontent.com/u/77208630?u=898d9963190b3e3b7160f02935283038233cb126&amp;v=4" width="180" alt="Raphaël avatar" style="border-radius: 18px;" />
 
 <a href="https://raphaelparmentier.fr">Portfolio</a>
 </td>
@@ -66,7 +66,7 @@ I'm Raph, a French student/beginner developer. I'm interested in new technologie
 <div align="center" width="100%">
 <h2 align="center">My Projects 📦</h2>
 
-<table width="100%">
+<table width="100%" style="border-radius: 18px">
 <tr>
 <td width="50%" valign="middle" align="center">
 
